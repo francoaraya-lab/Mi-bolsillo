@@ -1,0 +1,45 @@
+{
+  "default_category": "Por revisar",
+  "rules": [
+    {
+      "category": "Ingresos",
+      "type": "ingreso",
+      "keywords": ["ABONO SUELDO", "DEPOSITO", "TRANSFERENCIA RECIBIDA"]
+    },
+    {
+      "category": "Vivienda y Servicios",
+      "type": "fijo",
+      "keywords": ["ARRIENDO", "ENEL", "AGUAS ANDINAS", "METROGAS", "WOM", "ENTEL", "MOVISTAR", "VTR"]
+    },
+    {
+      "category": "Suscripciones",
+      "type": "fijo",
+      "keywords": ["SPOTIFY", "NETFLIX", "YOUTUBE", "DISNEY", "AMAZON PRIME", "ICLOUD", "GOOGLE ONE"]
+    },
+    {
+      "category": "Transporte",
+      "type": "variable",
+      "keywords": ["UBER", "CABIFY", "DIDI", "MOVIRED", "BIP!", "METRO", "COPEC", "SHELL"]
+    },
+    {
+      "category": "Supermercado",
+      "type": "variable",
+      "keywords": ["LIDER", "JUMBO", "SANTA ISABEL", "UNIMARC", "TOTTUS", "ACUENTA"]
+    },
+    {
+      "category": "Alimentacion y Cafe",
+      "type": "variable",
+      "keywords": ["STARBUCKS", "PEDIDOSYA", "UBER EATS", "RAPPI", "PANADERIA", "CAFETERIA"]
+    },
+    {
+      "category": "Salud y Farmacia",
+      "type": "variable",
+      "keywords": ["CRUZ VERDE", "SALCOBRAND", "AHUMADA", "DOCTOR SIMI", "CLINICA", "FONASA"]
+    },
+    {
+      "category": "Entretenimiento y Juegos",
+      "type": "variable",
+      "keywords": ["STEAMGAMES", "STEAM", "PLAYSTATION", "RIOT", "CINEPOLIS", "CINEMARK"]
+    }
+  ]
+}
